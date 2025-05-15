@@ -1,0 +1,9 @@
+.error-404 {
+  background-image: url("../assets/error.gif");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.error-404-title {
+  font-size: 100px;
+}
